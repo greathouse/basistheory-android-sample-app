@@ -102,7 +102,7 @@ public class Constants {
    *
    * @value #PAYMENT_GATEWAY_TOKENIZATION_NAME
    */
-  public static final String PAYMENT_GATEWAY_TOKENIZATION_NAME = "example";
+  public static final String PAYMENT_GATEWAY_TOKENIZATION_NAME = "basistheory";
 
   /**
    * Custom parameters required by the processor/gateway.
@@ -115,7 +115,7 @@ public class Constants {
   public static final HashMap<String, String> PAYMENT_GATEWAY_TOKENIZATION_PARAMETERS =
       new HashMap<String, String>() {{
         put("gateway", PAYMENT_GATEWAY_TOKENIZATION_NAME);
-        put("gatewayMerchantId", "exampleGatewayMerchantId");
+        put("gatewayMerchantId", "robertmerchant");
         // Your processor may require additional parameters.
       }};
 
